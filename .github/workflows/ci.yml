@@ -30,7 +30,7 @@ jobs:
         run: pnpm install --no-frozen-lockfile
 
       - name: Run Biome Formatter Check
-        run: pnpm run format -- --no-write
+        run: pnpm exec biome format .
 
       - name: Run Biome Linter
         run: pnpm run lint
