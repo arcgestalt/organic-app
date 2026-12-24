@@ -1,31 +1,262 @@
 ---
 import "../styles/global.css";
 
-const title = "ArC Gestalt — AI Infrastructure for Every Domain";
+const title = "ArC Gestalt — Enterprise AI Infrastructure";
 const description =
-	"ArC Gestalt is a domain-independent, multi-tenant AI platform: a unified model gateway, identity-first control plane, and isolated domain modules in one cloud-native ecosystem.";
+	"ArC Gestalt is a secure, strictly isolated enterprise AI platform for governed answers, embedded interfaces and predictable INR pricing.";
 const canonicalUrl = "https://arcgestalt.com/";
+const pilotHref =
+	"mailto:ai@arcgestalt.com?subject=14-Day%20Guided%20Pilot%20Inquiry";
+const contactHref = "mailto:ai@arcgestalt.com";
+
+const heroStats = [
+	{ value: "14 days", label: "Guided pilot" },
+	{ value: "45 min", label: "Production onboarding" },
+	{ value: "6 layers", label: "Customer isolation" },
+	{ value: "India", label: "Data residency" },
+];
+
+const problems = [
+	{
+		label: "01",
+		title: "Months of plumbing",
+		body: "Teams spend 6–12 months stitching together connectors, access control, search and billing before the first dependable answer reaches users.",
+		outcome: "Time to value is measured in quarters.",
+	},
+	{
+		label: "02",
+		title: "Unpredictable AI costs",
+		body: "Usage bills and document ingestion costs arrive after the fact. A single data-heavy team can erase the margin on an entire account.",
+		outcome: "Budgets need to be enforced during use, not after the invoice.",
+	},
+	{
+		label: "03",
+		title: "Isolation and compliance risk",
+		body: "Application-level filters can leak data under a single bug, while regulated buyers require evidence of control rather than assurances.",
+		outcome: "Shared infrastructure should be as safe as dedicated.",
+	},
+];
 
 const capabilities = [
 	{
 		label: "01",
-		title: "Unified AI gateway",
-		description:
-			"Route, meter, and govern every model call through one control plane across providers.",
+		title: "Identity and access",
+		body: "Single sign-on and directory sync for staff, with separate sign-in and access boundaries for end customers. Users who hold both roles resolve safely without exposing another customer's data.",
 	},
 	{
 		label: "02",
-		title: "Tenant isolation by design",
-		description:
-			"Identity, access policies, and per-tenant data boundaries are built into the core.",
+		title: "Enterprise connectors",
+		body: "14 connectors with one consistent setup and permission model. Core SaaS, storage and database sources arrive at launch, with service desks, additional databases and streaming sources added in later phases.",
 	},
 	{
 		label: "03",
-		title: "Any cloud, any domain",
-		description:
-			"Run on AWS, GCP, Cloudflare, or your own edge with pluggable domain modules.",
+		title: "Governed data pipeline",
+		body: "Every source follows one path: raw capture, cleaning and masking before AI sees it, then a search-ready index. Bad format or data changes stop at the gate and every step is replayable.",
+	},
+	{
+		label: "04",
+		title: "Fully managed AI",
+		body: "Managed models for generation and retrieval, with cited answers, smart response caching and staged quality checks. Designed for retrieval in 80 ms or better for most requests.",
+	},
+	{
+		label: "05",
+		title: "Embedded experience",
+		body: "An AI workspace that adopts your product's styling and updates in place without iframes or visible lag. Designed for perceived updates under 100 ms.",
+	},
+	{
+		label: "06",
+		title: "Operations and cost control",
+		body: "A real-time usage ledger, 80% budget alerts and hard spending caps. Policy-driven controls, tamper-evident audit logs and automated restore drills keep day-two operations predictable.",
 	},
 ];
+
+const dataStages = [
+	{
+		label: "Stage 01",
+		title: "Capture",
+		body: "Raw files and updates land unchanged in secure storage with full replay, so sources are never re-pulled.",
+	},
+	{
+		label: "Stage 02",
+		title: "Protect",
+		body: "Sensitive data is masked before any model sees it. Format and quality checks stop bad data at the gate.",
+	},
+	{
+		label: "Stage 03",
+		title: "Serve",
+		body: "Clean content is published to search and downstream workflows in one commit. Permission changes apply instantly without re-indexing.",
+	},
+];
+
+const lifecycle = [
+	{
+		label: "Day 0",
+		title: "Guided pilot",
+		body: "A 14-day sandbox with 5 seats, 500 queries and 250 MB. Validate answers, speed and guardrails on your own documents.",
+	},
+	{
+		label: "Day 1",
+		title: "Onboard in 45 minutes",
+		body: "A seven-step go-live covers single sign-on, customer isolation, encryption keys, quotas and final checks — with no manual operations work.",
+	},
+	{
+		label: "Ongoing",
+		title: "Operate with confidence",
+		body: "Self-service connectors, zero-downtime rule updates, live usage controls and continuous service checks keep the workspace dependable.",
+	},
+	{
+		label: "Exit",
+		title: "Certified clean exit",
+		body: "Export in open formats, purge across every plane within 72 hours, destroy customer keys and receive a signed deletion certificate.",
+	},
+];
+
+const isolationRings = [
+	[
+		"Database",
+		"Customer isolation is enforced by the database itself across every table and query.",
+	],
+	[
+		"Network",
+		"Each customer runs in a dedicated logical network boundary; traffic is denied by default.",
+	],
+	[
+		"Identity",
+		"Workloads use short-lived credentials and policy checks that complete in under a millisecond.",
+	],
+	[
+		"Events",
+		"Every background event is scoped to one customer and its permission set.",
+	],
+	[
+		"Cache",
+		"Cached data is partitioned and access-controlled per customer.",
+	],
+	[
+		"Secrets and storage",
+		"Customer-scoped secret storage, separate encryption keys and optional customer-managed keys.",
+	],
+];
+
+const compliancePoints = [
+	{
+		title: "India data residency",
+		body: "Hosted in India with regional deployment options for regulated workloads.",
+	},
+	{
+		title: "Mapped controls",
+		body: "SOC 2, GDPR, HIPAA, RBI localisation, DPDP Act 2023, EU AI Act, NIST and ISO 42001.",
+	},
+	{
+		title: "Continuous policy enforcement",
+		body: "Default-deny access checks evaluated on every request, route and tool call.",
+	},
+	{
+		title: "Tamper-evident audit",
+		body: "Signed, immutable audit receipts with clear retention and export.",
+	},
+	{
+		title: "Data erasure",
+		body: "Consent withdrawal stops indexing within 15 minutes; full purge follows within 72 hours with a signed certificate.",
+	},
+	{
+		title: "Verified recovery",
+		body: "Monthly restore drills validate a 30-minute recovery objective.",
+	},
+];
+
+const deployments = [
+	{
+		label: "Launching now",
+		title: "Shared India region",
+		body: "A single-zone managed environment in India where up to 25 organizations share the same infrastructure with six isolation layers.",
+	},
+	{
+		label: "Planned",
+		title: "Regional expansion",
+		body: "A North America region and multi-zone high availability follow demand, using the same repeatable deployment model.",
+	},
+	{
+		label: "Opt-in",
+		title: "Sovereign enclave",
+		body: "Isolated deployments inside a customer's own cloud account or a fully disconnected environment for regulated and zero-egress requirements.",
+	},
+];
+
+const tiers = [
+	{
+		name: "Starter",
+		price: "₹1,499",
+		minSeats: "10 seats minimum",
+		minBill: "₹14,990 / month minimum",
+		queries: "250 / seat / month",
+		ingest: "100 MB / seat / month",
+		overage: "₹2.50 / query · ₹6,500 / GB",
+		fit: "Consulting, legal, accounting and early-stage teams.",
+		featured: false,
+		subject: "Starter%20Plan%20Inquiry",
+	},
+	{
+		name: "Growth",
+		price: "₹1,199",
+		minSeats: "40 seats minimum",
+		minBill: "₹47,960 / month minimum",
+		queries: "300 / seat / month",
+		ingest: "100 MB / seat / month",
+		overage: "₹2.00 / query · ₹6,000 / GB",
+		fit: "Mid-market SaaS, healthcare chains, logistics and B2B operations.",
+		featured: true,
+		subject: "Growth%20Plan%20Inquiry",
+	},
+	{
+		name: "Enterprise",
+		price: "₹999",
+		minSeats: "150 seats minimum",
+		minBill: "₹1,49,850 / month minimum",
+		queries: "300 / seat / month",
+		ingest: "75 MB / seat / month",
+		overage: "₹1.75 / query · ₹5,500 / GB",
+		fit: "Regulated BFSI, NBFCs and large organizations needing SSO, residency and audit.",
+		featured: false,
+		subject: "Enterprise%20Plan%20Inquiry",
+	},
+];
+
+const pilotSteps = [
+	"Schedule a 20-minute scoping call and select your pilot document set.",
+	"Receive an isolated 14-day sandbox: 5 seats, 500 queries and 250 MB.",
+	"Validate accuracy, speed and guardrails with your stakeholders.",
+	"Graduate to Starter, Growth or Enterprise in about 45 minutes.",
+];
+
+const faqs = [
+	{
+		q: "Is our data used to train AI models?",
+		a: "No. Customer content stays inside strict customer boundaries, is never used to train foundation models, and sensitive fields are masked before AI processing where required.",
+	},
+	{
+		q: "Can we try the platform before committing?",
+		a: "Yes. The 14-day Guided Pilot runs in an isolated sandbox capped at 5 seats, 500 queries and 250 MB, with no infrastructure setup required from your team.",
+	},
+	{
+		q: "How is pricing calculated?",
+		a: "Each seat includes a pooled query and document-ingestion allowance. Usage beyond the allowance is billed at the published rates, with no pass-through AI usage invoices or hidden multipliers.",
+	},
+	{
+		q: "What happens when we leave?",
+		a: "You can export your data in open formats, purge it across every plane within 72 hours, destroy customer encryption keys and receive a signed deletion certificate.",
+	},
+];
+
+const structuredData = {
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	name: "ArC Gestalt",
+	url: "https://arcgestalt.com/",
+	logo: "https://arcgestalt.com/brand/mark-square-256.png",
+	email: "ai@arcgestalt.com",
+	description,
+};
 ---
 
 <!doctype html>
@@ -36,27 +267,38 @@ const capabilities = [
 		<title>{title}</title>
 		<meta name="description" content={description} />
 		<link rel="canonical" href={canonicalUrl} />
-		<meta name="theme-color" content="#06080f" />
+		<meta name="theme-color" content="#0d1117" />
 		<meta name="color-scheme" content="dark" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="/brand/favicon-32.png"
+		/>
 		<link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+		<link rel="manifest" href="/site.webmanifest" />
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="ArC Gestalt" />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonicalUrl} />
-		<meta name="twitter:card" content="summary" />
+		<meta property="og:image" content={`${canonicalUrl}og-image.png`} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={`${canonicalUrl}og-image.png`} />
 		<meta name="generator" content={Astro.generator} />
+		<script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 	</head>
 	<body class="min-h-screen">
 		<a class="skip-link" href="#main">Skip to content</a>
 		<div class="arc-night-canvas fixed inset-0 -z-20" aria-hidden="true"></div>
 		<div class="arc-night-grid pointer-events-none fixed inset-0 -z-10" aria-hidden="true"></div>
 
-		<header class="sticky top-0 z-50 border-b border-line bg-night-0/80 backdrop-blur-md">
+		<header class="sticky top-0 z-50 border-b border-line bg-night-0/85 backdrop-blur-md">
 			<div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
 				<a href="/" aria-label="ArC Gestalt home" class="inline-flex items-center">
 					<img
@@ -72,85 +314,127 @@ const capabilities = [
 				<nav aria-label="Primary" class="flex items-center gap-2 sm:gap-6">
 					<a
 						href="#platform"
-						class="hidden text-sm font-medium text-muted transition-colors hover:text-ink sm:inline"
+						class="hidden text-sm font-medium text-muted transition-colors hover:text-ink md:inline"
 					>
 						Platform
 					</a>
 					<a
-						href="https://github.com/arcgestalt"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="hidden text-sm font-medium text-muted transition-colors hover:text-ink sm:inline"
+						href="#security"
+						class="hidden text-sm font-medium text-muted transition-colors hover:text-ink md:inline"
 					>
-						GitHub
+						Security
 					</a>
-					<a href="mailto:ai@arcgestalt.com" class="btn btn-primary !min-h-10 !px-4 !text-sm">
-						Get in touch
+					<a
+						href="#pricing"
+						class="hidden text-sm font-medium text-muted transition-colors hover:text-ink md:inline"
+					>
+						Pricing
+					</a>
+					<a href={pilotHref} class="btn btn-primary !min-h-10 !px-4 !text-sm">
+						Start a pilot
 					</a>
 				</nav>
 			</div>
 		</header>
 
 		<main id="main">
-			<section class="mx-auto max-w-5xl px-6 pb-20 pt-24 text-center sm:pt-32">
+			<section class="mx-auto max-w-6xl px-6 pb-16 pt-20 text-center sm:pt-28">
 				<p class="pill">
 					<span class="pill-dot" aria-hidden="true"></span>
-					ArC AI Infrastructure
+					Architecture complete · India launch underway
 				</p>
 
-				<h1 class="mx-auto mt-7 max-w-3xl text-balance text-4xl font-semibold tracking-tight sm:text-6xl lg:text-7xl">
-					AI infrastructure for <span class="text-accent-gradient">every domain.</span>
+				<h1 class="mx-auto mt-7 max-w-4xl text-balance text-4xl font-semibold tracking-tight sm:text-6xl lg:text-7xl">
+					Enterprise AI,<br />
+					<span class="text-accent-gradient">ready for production.</span>
 				</h1>
 
-				<p class="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-muted sm:text-lg">
-					A domain-independent, multi-tenant AI platform — unified model gateway, identity-first
-					control plane, and isolated domain modules in one cloud-native ecosystem.
+				<p class="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-body sm:text-lg">
+					ArC Gestalt gives your teams a secure, strictly isolated AI workspace
+					— cited answers from your own documents, an interface that feels
+					native to your product, and predictable INR pricing.
 				</p>
 
 				<div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-					<a href="#platform" class="btn btn-primary w-full sm:w-auto">
-						Explore the platform
-						<svg
-							aria-hidden="true"
-							width="16"
-							height="16"
-							viewBox="0 0 16 16"
-							fill="none"
-							xmlns="http://www.w3.org/2000/svg"
-						>
-							<path
-								d="M3.5 8h9m0 0L9 4.5M12.5 8 9 11.5"
-								stroke="currentColor"
-								stroke-width="1.5"
-								stroke-linecap="round"
-								stroke-linejoin="round"></path>
-						</svg>
+					<a href="#pilot" class="btn btn-primary w-full sm:w-auto">
+						Start a 14-day pilot
 					</a>
-					<a
-						href="https://github.com/arcgestalt"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="btn btn-secondary w-full sm:w-auto"
-					>
-						View on GitHub
+					<a href="#platform" class="btn btn-secondary w-full sm:w-auto">
+						Explore the platform
 					</a>
 				</div>
 
-				<ul
-					class="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm text-muted"
-					aria-label="Platform highlights"
-				>
-					<li>Multi-tenant by design</li>
-					<li class="hidden sm:block" aria-hidden="true">·</li>
-					<li>Open standards</li>
-					<li class="hidden sm:block" aria-hidden="true">·</li>
-					<li>Cloud-native edge</li>
-				</ul>
+				<p class="mt-5 text-sm text-muted">
+					No infrastructure work — 5 seats, 500 queries and 250 MB included.
+				</p>
+
+				<dl class="mx-auto mt-14 grid max-w-4xl grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4">
+					{
+						heroStats.map((stat) => (
+							<div class="bg-night-1/80 px-5 py-5 text-center">
+								<dt class="sr-only">{stat.label}</dt>
+								<dd class="text-2xl font-semibold tracking-tight text-ink">
+									{stat.value}
+								</dd>
+								<dd class="mt-1 text-xs font-medium tracking-wide text-muted">
+									{stat.label}
+								</dd>
+							</div>
+						))
+					}
+				</dl>
 			</section>
 
-			<section id="platform" aria-labelledby="platform-heading" class="mx-auto max-w-6xl px-6 pb-24">
-				<h2 id="platform-heading" class="sr-only">Platform capabilities</h2>
-				<div class="grid gap-5 md:grid-cols-3">
+			<section class="border-y border-line bg-night-1/40">
+				<div class="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+					<div class="mx-auto max-w-2xl text-center">
+						<p class="eyebrow">Why ArC Gestalt</p>
+						<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+							Most enterprise AI projects stall before production.
+						</h2>
+						<p class="mt-4 text-pretty text-base leading-relaxed text-muted">
+							The hard part is rarely the model. It is the secure plumbing
+							around it — connectors, isolation, access, cost control and audit.
+						</p>
+					</div>
+
+					<div class="mt-12 grid gap-5 md:grid-cols-3">
+						{
+							problems.map((problem) => (
+								<article class="card">
+									<p class="text-xs font-semibold tracking-[0.16em] text-accent-ink">
+										{problem.label}
+									</p>
+									<h3 class="mt-4 text-lg font-semibold tracking-tight text-ink">
+										{problem.title}
+									</h3>
+									<p class="mt-2 text-sm leading-relaxed text-body">
+										{problem.body}
+									</p>
+									<p class="mt-4 border-t border-line pt-4 text-sm font-medium text-muted">
+										{problem.outcome}
+									</p>
+								</article>
+							))
+						}
+					</div>
+				</div>
+			</section>
+
+			<section id="platform" class="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+				<div class="mx-auto max-w-2xl text-center">
+					<p class="eyebrow">The platform</p>
+					<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+						One platform for the whole enterprise AI lifecycle.
+					</h2>
+					<p class="mt-4 text-pretty text-base leading-relaxed text-muted">
+						Six connected capabilities replace the custom glue most teams build
+						separately — on one shared architecture with no forks per customer
+						or industry.
+					</p>
+				</div>
+
+				<div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
 					{
 						capabilities.map((capability) => (
 							<article class="card">
@@ -160,8 +444,81 @@ const capabilities = [
 								<h3 class="mt-4 text-lg font-semibold tracking-tight text-ink">
 									{capability.title}
 								</h3>
-								<p class="mt-2 text-sm leading-relaxed text-muted">
-									{capability.description}
+								<p class="mt-2 text-sm leading-relaxed text-body">
+									{capability.body}
+								</p>
+							</article>
+						))
+					}
+				</div>
+
+				<div class="card mt-6 p-7 sm:p-9">
+					<div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+						<div>
+							<p class="eyebrow">Data pipeline</p>
+							<h3 class="mt-3 text-2xl font-semibold tracking-tight text-ink">
+								One path from raw documents to trusted answers.
+							</h3>
+						</div>
+						<p class="max-w-md text-sm leading-relaxed text-muted">
+							Every enterprise source goes through the same three stages, so
+							quality and privacy do not depend on the connector.
+						</p>
+					</div>
+
+					<div class="mt-8 grid gap-6 md:grid-cols-3">
+						{
+							dataStages.map((stage) => (
+								<div class="border-t border-line pt-5">
+									<p class="text-xs font-semibold tracking-[0.16em] text-accent-ink">
+										{stage.label}
+									</p>
+									<h4 class="mt-3 text-base font-semibold tracking-tight text-ink">
+										{stage.title}
+									</h4>
+									<p class="mt-2 text-sm leading-relaxed text-body">
+										{stage.body}
+									</p>
+								</div>
+							))
+						}
+					</div>
+
+					<ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 border-t border-line pt-6 text-sm text-muted">
+						<li>Replayable ingestion</li>
+						<li>Masked before AI</li>
+						<li>Format-change protection</li>
+						<li>End-to-end lineage</li>
+						<li>Instant permission updates</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="mx-auto max-w-6xl px-6 pb-20 sm:pb-24">
+				<div class="mx-auto max-w-2xl text-center">
+					<p class="eyebrow">Customer lifecycle</p>
+					<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+						From first pilot to certified exit.
+					</h2>
+					<p class="mt-4 text-pretty text-base leading-relaxed text-muted">
+						Every stage is scripted, metered and auditable — so onboarding does
+						not become a services project and offboarding does not become a
+						risk.
+					</p>
+				</div>
+
+				<div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+					{
+						lifecycle.map((step) => (
+							<article class="card">
+								<p class="text-xs font-semibold tracking-[0.16em] text-accent-ink">
+									{step.label}
+								</p>
+								<h3 class="mt-4 text-lg font-semibold tracking-tight text-ink">
+									{step.title}
+								</h3>
+								<p class="mt-2 text-sm leading-relaxed text-body">
+									{step.body}
 								</p>
 							</article>
 						))
@@ -169,49 +526,287 @@ const capabilities = [
 				</div>
 			</section>
 
-			<section class="mx-auto max-w-6xl px-6 pb-24">
-				<div class="card flex flex-col items-start justify-between gap-6 p-8 sm:p-10 md:flex-row md:items-center">
-					<div>
-						<h2 class="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-							Build once. Serve any domain.
+			<section id="security" class="border-y border-line bg-night-1/40">
+				<div class="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+					<div class="mx-auto max-w-2xl text-center">
+						<p class="eyebrow">Security and governance</p>
+						<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+							Isolation is enforced at six independent layers.
 						</h2>
-						<p class="mt-2 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-							Start with a single vertical and scale on one shared infrastructure core.
+						<p class="mt-4 text-pretty text-base leading-relaxed text-muted">
+							Sharing infrastructure should never mean sharing risk. Customer
+							boundaries are enforced in the data, network, identity and audit
+							layers — not only in application code.
 						</p>
 					</div>
-					<a href="mailto:ai@arcgestalt.com" class="btn btn-primary shrink-0">
-						Start a conversation
-					</a>
+
+					<div class="mt-12 grid gap-8 lg:grid-cols-5">
+						<div class="grid gap-5 sm:grid-cols-2 lg:col-span-3">
+							{
+								isolationRings.map(([title, body], index) => (
+									<article class="card">
+										<p class="text-xs font-semibold tracking-[0.16em] text-accent-ink">
+											Layer {String(index + 1).padStart(2, "0")}
+										</p>
+										<h3 class="mt-4 text-base font-semibold tracking-tight text-ink">
+											{title}
+										</h3>
+										<p class="mt-2 text-sm leading-relaxed text-body">
+											{body}
+										</p>
+									</article>
+								))
+							}
+						</div>
+
+						<aside class="card lg:col-span-2">
+							<p class="eyebrow">Governance</p>
+							<h3 class="mt-3 text-xl font-semibold tracking-tight text-ink">
+								Controls built for regulated buyers.
+							</h3>
+							<ul class="mt-6 space-y-5">
+								{
+									compliancePoints.map((point) => (
+										<li class="border-t border-line pt-5">
+											<p class="text-sm font-semibold text-ink">
+												{point.title}
+											</p>
+											<p class="mt-1 text-sm leading-relaxed text-body">
+												{point.body}
+											</p>
+										</li>
+									))
+								}
+							</ul>
+						</aside>
+					</div>
+				</div>
+			</section>
+
+			<section class="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+				<div class="mx-auto max-w-2xl text-center">
+					<p class="eyebrow">Deployment</p>
+					<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+						Built for India today. Ready to scale globally.
+					</h2>
+					<p class="mt-4 text-pretty text-base leading-relaxed text-muted">
+						Architecture complete. India launch underway. Initial design
+						partners are onboarding for 14-day Guided Pilots now.
+					</p>
+				</div>
+
+				<div class="mt-12 grid gap-5 md:grid-cols-3">
+					{
+						deployments.map((item) => (
+							<article class="card">
+								<p class="text-xs font-semibold tracking-[0.16em] text-accent-ink">
+									{item.label}
+								</p>
+								<h3 class="mt-4 text-lg font-semibold tracking-tight text-ink">
+									{item.title}
+								</h3>
+								<p class="mt-2 text-sm leading-relaxed text-body">
+									{item.body}
+								</p>
+							</article>
+						))
+					}
+				</div>
+			</section>
+
+			<section id="pricing" class="arc-daylight border-y border-line">
+				<div class="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+					<div class="mx-auto max-w-2xl text-center">
+						<p class="eyebrow">Pricing</p>
+						<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+							Simple, transparent INR pricing.
+						</h2>
+						<p class="mt-4 text-pretty text-base leading-relaxed text-muted">
+							Seat-plus-usage pricing with pooled organization allowances and
+							explicit overage rates. No hidden usage multipliers.
+						</p>
+					</div>
+
+					<div class="mt-12 grid gap-5 lg:grid-cols-3">
+						{
+							tiers.map((tier) => (
+								<article
+									class={`plan-card ${tier.featured ? "plan-card-featured" : ""}`}
+								>
+									<div class="flex items-center justify-between gap-3">
+										<h3 class="text-lg font-semibold tracking-tight text-ink">
+											{tier.name}
+										</h3>
+										{tier.featured && (
+											<span class="rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent-ink">
+												Most popular
+											</span>
+										)}
+									</div>
+									<p class="mt-6 flex items-baseline gap-1">
+										<span class="text-4xl font-semibold tracking-tight tabular-nums text-ink">
+											{tier.price}
+										</span>
+										<span class="text-sm text-muted">/ seat / month</span>
+									</p>
+									<p class="mt-1 text-xs text-muted">{tier.minSeats}</p>
+									<p class="text-xs text-muted">{tier.minBill}</p>
+
+									<dl class="mt-6 space-y-3 border-t border-line pt-6 text-sm">
+										<div class="flex items-center justify-between gap-4">
+											<dt class="whitespace-nowrap text-muted">Queries</dt>
+											<dd class="whitespace-nowrap text-right font-medium text-ink">
+												{tier.queries}
+											</dd>
+										</div>
+										<div class="flex items-center justify-between gap-4">
+											<dt class="whitespace-nowrap text-muted">Ingestion</dt>
+											<dd class="whitespace-nowrap text-right font-medium text-ink">
+												{tier.ingest}
+											</dd>
+										</div>
+										<div class="flex items-start justify-between gap-4">
+											<dt class="whitespace-nowrap text-muted">Overage</dt>
+											<dd class="text-right font-medium text-ink">
+												{tier.overage}
+											</dd>
+										</div>
+									</dl>
+
+									<p class="mt-6 flex-1 text-sm leading-relaxed text-body">
+										{tier.fit}
+									</p>
+
+									<a
+										href={`mailto:ai@arcgestalt.com?subject=${tier.subject}`}
+										class={`btn mt-7 w-full ${tier.featured ? "btn-primary" : "btn-secondary"}`}
+									>
+										Talk to us
+									</a>
+								</article>
+							))
+						}
+					</div>
+
+					<p class="mx-auto mt-8 max-w-3xl text-center text-xs leading-relaxed text-muted">
+						Prices are in Indian rupees per seat per month and exclude 18% GST.
+						Allowances pool across your organization. Extra queries and
+						ingestion are billed at the listed rates; historical backfills over
+						20 GB are quoted separately.
+					</p>
+				</div>
+			</section>
+
+			<section id="pilot" class="mx-auto max-w-6xl px-6 py-20 sm:py-24">
+				<div class="card p-8 sm:p-10 lg:p-12">
+					<div class="grid items-center gap-10 lg:grid-cols-[1.4fr_1fr]">
+						<div>
+							<p class="eyebrow">Guided pilot</p>
+							<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+								See it on your documents in 14 days.
+							</h2>
+							<p class="mt-4 max-w-xl text-pretty text-base leading-relaxed text-body">
+								Start with an isolated sandbox and a real workflow. No
+								infrastructure setup, no ML engineering, no long procurement
+								cycle.
+							</p>
+
+							<ol class="mt-7 space-y-4">
+								{
+									pilotSteps.map((step, index) => (
+										<li class="flex gap-4 text-sm leading-relaxed text-body">
+											<span class="flex h-6 w-6 flex-none items-center justify-center rounded-full border border-line-strong text-xs font-semibold text-accent-ink">
+												{index + 1}
+											</span>
+											<span>{step}</span>
+										</li>
+									))
+								}
+							</ol>
+
+							<div class="mt-8 flex flex-col gap-3 sm:flex-row">
+								<a href={pilotHref} class="btn btn-primary">
+									Request a pilot
+								</a>
+								<a href={contactHref} class="btn btn-secondary">
+									Talk to the team
+								</a>
+							</div>
+						</div>
+
+						<aside class="rounded-2xl border border-line bg-night-0/60 p-7 text-center">
+							<div class="mx-auto inline-flex rounded-xl bg-ivory px-6 py-4">
+								<img
+									src="/brand/lockup-stacked-h120.png"
+									alt="ArC Gestalt"
+									width="246"
+									height="120"
+									class="h-24 w-auto"
+								/>
+							</div>
+							<p class="mt-6 text-xs font-semibold tracking-[0.16em] text-accent-ink">
+								14-Day Guided Pilot
+							</p>
+							<ul class="mt-5 space-y-3 text-sm text-body">
+								<li class="border-t border-line pt-3">5 seats</li>
+								<li class="border-t border-line pt-3">500 live queries</li>
+								<li class="border-t border-line pt-3">250 MB of documents</li>
+								<li class="border-t border-line pt-3">
+									Isolated sandbox · India-hosted
+								</li>
+							</ul>
+							<p class="mt-6 text-xs leading-relaxed text-muted">
+								Graduate to a paid plan in about 45 minutes when you are ready.
+							</p>
+						</aside>
+					</div>
+				</div>
+			</section>
+
+			<section class="mx-auto max-w-4xl px-6 pb-20 sm:pb-24">
+				<div class="mx-auto max-w-2xl text-center">
+					<p class="eyebrow">Common questions</p>
+					<h2 class="mt-4 text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+						Clear answers before you start.
+					</h2>
+				</div>
+
+				<div class="mt-10 space-y-5">
+					{
+						faqs.map((faq) => (
+							<details class="drawer">
+								<summary>{faq.q}</summary>
+								<p class="mt-4 text-sm leading-relaxed text-body">{faq.a}</p>
+							</details>
+						))
+					}
 				</div>
 			</section>
 		</main>
 
 		<footer class="border-t border-line">
-			<div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-muted sm:flex-row">
-				<a href="/" aria-label="ArC Gestalt home" class="inline-flex items-center">
-					<img
-						src="/brand/mark-48.png"
-						srcset="/brand/mark-48.png 1x, /brand/mark-96.png 2x"
-						alt=""
-						width="28"
-						height="28"
-						class="h-7 w-auto"
-					/>
-					<span class="ml-2 font-medium text-ink">ArC Gestalt</span>
-				</a>
-				<p>© {new Date().getFullYear()} ArC Gestalt. All rights reserved.</p>
-				<div class="flex items-center gap-6">
-					<a
-						href="https://github.com/arcgestalt"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="transition-colors hover:text-ink"
-					>
-						GitHub
+			<div class="mx-auto max-w-6xl px-6 py-10">
+				<div class="flex flex-col items-center justify-between gap-6 text-sm text-muted sm:flex-row">
+					<a href="/" aria-label="ArC Gestalt home" class="inline-flex items-center">
+						<img
+							src="/brand/mark-48.png"
+							srcset="/brand/mark-48.png 1x, /brand/mark-96.png 2x, /brand/mark-144.png 3x"
+							alt=""
+							width="28"
+							height="28"
+							class="h-7 w-auto"
+						/>
+						<span class="ml-2 font-medium text-ink">ArC Gestalt</span>
 					</a>
-					<a href="mailto:ai@arcgestalt.com" class="transition-colors hover:text-ink">
-						Contact
-					</a>
+
+					<nav aria-label="Footer" class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+						<a href="#platform" class="transition-colors hover:text-ink">Platform</a>
+						<a href="#security" class="transition-colors hover:text-ink">Security</a>
+						<a href="#pricing" class="transition-colors hover:text-ink">Pricing</a>
+						<a href={contactHref} class="transition-colors hover:text-ink">Contact</a>
+					</nav>
+
+					<p>© {new Date().getFullYear()} ArC Gestalt. All rights reserved.</p>
 				</div>
 			</div>
 		</footer>
